@@ -1,12 +1,9 @@
-// src/app/page.tsx
 'use client';
 
 import { useState, useEffect } from 'react';
 import { generateInvoiceNumber, formatWhatsAppNumber } from '../utils/helpers';
 import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
-
-// Definisi Tipe Data
 interface Customer {
   name: string;
   phone: string;
@@ -115,12 +112,13 @@ export default function Home() {
     doc.setFontSize(10); 
     doc.setTextColor(100);
     doc.text('Informasi Pembayaran:',14,finalY+32); 
-    doc.text('- BCA: 1234 5678 90 a.n. Toko Roti Kelinci', 14, finalY + 38);
-    doc.text('- Mandiri: 0987 6543 21 a.n. Toko Roti Kelinci', 14, finalY + 44);
+    doc.text('- BCA: 5845055162 a.n. Tri Wuryanto', 14, finalY + 38);
+    doc.text('- Mandiri: 1360018485596 a.n. Tri Wuryanto', 14, finalY + 44);
+    doc.text('- BNI: 0037108912 a.n. Tri Wuryanto', 14, finalY + 50);
 
     doc.setFontSize(12); 
     doc.setTextColor(0);
-    doc.text('Terima kasih telah berbelanja!', 14, finalY + 56); 
+    doc.text('Terima kasih telah berbelanja!', 14, finalY + 62); 
 
     doc.save(`invoice-${invoiceMeta.id}.pdf`); 
   };

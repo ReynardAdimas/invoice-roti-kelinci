@@ -1,4 +1,3 @@
-// src/app/api/invoice/route.ts
 import { google } from 'googleapis';
 import { NextRequest, NextResponse } from 'next/server';
 
