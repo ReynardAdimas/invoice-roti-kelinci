@@ -37,7 +37,10 @@ export default function Home() {
       setCustomer(parsed.customer);
       setItems(parsed.items);
       setDiscount(parsed.discount);
-      setInvoiceMeta(parsed.invoiceMeta || { id: generateInvoiceNumber(), date: new Date().toISOString().split('T')[0] });
+      setInvoiceMeta({
+        id: parsed.invoiceMeta?.id || generateInvoiceNumber(), 
+        date: new Date().toISOString().split('T')[0]
+      });
     } else {
       setInvoiceMeta(prev => ({ ...prev, id: generateInvoiceNumber() }));
     }
