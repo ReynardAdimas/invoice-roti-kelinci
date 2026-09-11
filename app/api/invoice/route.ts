@@ -36,8 +36,8 @@ export async function POST(request: NextRequest) {
     });
 
     return NextResponse.json({ success: true, message: 'Data berhasil disimpan' }, { status: 200 });
-  } catch (error) {
-    console.error('Spreadsheet Error:', error);
+  } catch (error: any) {
+    console.error('Spreadsheet Error detail:', JSON.stringify(error?.response?.data ?? error?.errors ?? error?.message ?? error));
     return NextResponse.json({ success: false, message: 'Gagal menyimpan data' }, { status: 500 });
   }
 }
