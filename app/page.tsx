@@ -118,10 +118,11 @@ export default function Home() {
     doc.text('- BCA: 5845055162 a.n. Tri Wuryanto', 14, finalY + 38);
     doc.text('- Mandiri: 1360018485596 a.n. Tri Wuryanto', 14, finalY + 44);
     doc.text('- BNI: 0037108912 a.n. Tri Wuryanto', 14, finalY + 50);
+    doc.text('- CIMB Niaga: 760175403300 a.n. Tri Wuryanto', 14, finalY + 56);
 
     doc.setFontSize(12); 
     doc.setTextColor(0);
-    doc.text('Terima kasih telah berbelanja!', 14, finalY + 62); 
+    doc.text('Terima kasih telah berbelanja!', 14, finalY + 68); 
 
     doc.save(`invoice-${invoiceMeta.id}.pdf`); 
   };
